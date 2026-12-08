@@ -1,0 +1,1 @@
+{"root":["./src/App.tsx","./src/main.tsx","./src/types.ts","./src/utils.ts","./src/components/HomeScreen.tsx","./src/components/Icon.tsx","./src/components/QuizScreen.tsx","./src/components/ResultScreen.tsx","./src/components/StatsScreen.tsx","./src/data/questions.ts"],"version":"5.8.3"}

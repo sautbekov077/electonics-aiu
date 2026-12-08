@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Тренажёр по электронике">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ef3340"/>
+      <stop offset="1" stop-color="#b31320"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <!-- плата / микро схема -->
+  <rect x="118" y="118" width="276" height="276" rx="44" fill="none" stroke="#fff" stroke-width="20"/>
+  <rect x="166" y="166" width="180" height="180" rx="26" fill="#fff" opacity="0.14"/>
+  <!-- входные дорожки -->
+  <path d="M64 196 H118 M64 256 H118 M64 316 H118" stroke="#fff" stroke-width="18" stroke-linecap="round"/>
+  <!-- выходная дорожка -->
+  <path d="M394 256 H448" stroke="#16a34a" stroke-width="22" stroke-linecap="round"/>
+  <!-- логический элемент: прямоугольник И с выходом -->
+  <path d="M186 196 H262 A60 60 0 0 1 262 316 H186 Z" fill="#fff"/>
+  <path d="M272 226 A36 36 0 0 1 272 286" fill="none" stroke="#fff" stroke-width="18" stroke-linecap="round"/>
+  <!-- контактная точка -->
+  <circle cx="322" cy="256" r="20" fill="#16a34a"/>
+  <circle cx="322" cy="256" r="9" fill="#fff"/>
+  <!-- короткие перемычки на входе -->
+  <circle cx="118" cy="196" r="13" fill="#fff"/>
+  <circle cx="118" cy="256" r="13" fill="#fff"/>
+  <circle cx="118" cy="316" r="13" fill="#fff"/>
+</svg>
